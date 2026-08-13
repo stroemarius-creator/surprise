@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ef78ae">
+  <title>Antonia, am o întrebare...</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="clouds" aria-hidden="true"></div>
+
+    <section class="screen active" id="ask" aria-labelledby="ask-title">
+      <div class="pixel-picture"><span id="ask-emoji">🥺</span></div>
+      <p class="kicker">A LITTLE QUESTION FOR ANTONIA</p>
+      <h1 id="ask-title">Antonia, will you<br>go out with me?</h1>
+      <p class="subtitle">Coffee, a walk, and hopefully a really good time.</p>
+      <div class="answer-row">
+        <button class="btn primary" id="yes-button">YES ✦</button>
+        <button class="btn secondary" id="no-button">No</button>
+      </div>
+      <p class="reaction" id="reaction">Are you sure? 🥺</p>
+      <p class="respect">No pressure — răspunsul tău contează.</p>
+    </section>
+
+    <section class="screen" id="yay" aria-labelledby="yay-title">
+      <div class="pixel-picture"><span>💞</span></div>
+      <h1 id="yay-title">YAY!</h1>
+      <p class="subtitle strong">I'm so glad you said yes.</p>
+      <button class="btn wide next" data-next="date">PRESS TO CONTINUE →</button>
+    </section>
+
+    <section class="screen" id="date" aria-labelledby="date-title">
+      <div class="pixel-picture small"><span>🐱</span></div>
+      <h1 id="date-title">PICK A DATE</h1>
+      <p class="subtitle strong">Choose the day for our cute little plan.</p>
+      <label class="date-box">Our date<input type="date" id="date-input"></label>
+      <p class="field-error" id="date-error"></p>
+      <button class="btn wide" id="date-next">CONTINUE →</button>
+    </section>
+
+    <section class="screen" id="activity" aria-labelledby="activity-title">
+      <div class="pixel-picture small"><span>✨</span></div>
+      <h1 id="activity-title">WHAT WOULD YOU<br>LIKE TO DO?</h1>
+      <div class="activity-grid" id="activity-grid">
+        <button class="choice">DINNER DATE</button><button class="choice">MOVIE NIGHT</button>
+        <button class="choice">COFFEE &amp; WALK</button><button class="choice">PICNIC</button>
+        <button class="choice">MINI GOLF</button><button class="choice">SURPRISE ME</button>
+      </div>
+      <p class="field-error" id="activity-error"></p>
+      <button class="btn wide" id="finish">LOCK IT IN 🔒</button>
+    </section>
+
+    <section class="screen" id="summary" aria-labelledby="summary-title">
+      <div class="pixel-picture"><span>🐻‍❄️</span></div>
+      <h1 id="summary-title">IT'S A DATE!</h1>
+      <div class="summary-card">
+        <p><span>DATE:</span> <strong id="chosen-date"></strong></p>
+        <p><span>ACTIVITY:</span> <strong id="chosen-activity"></strong></p>
+      </div>
+      <p class="subtitle">Take a screenshot and send it to Marius 💗</p>
+      <button class="btn secondary" id="restart">START AGAIN</button>
+    </section>
+
+    <div class="hills" aria-hidden="true"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
